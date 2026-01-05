@@ -1,0 +1,10 @@
+# Goal
+string target_map
+geometry_msgs/PoseStamped goal_pose  # Optional: if not set, uses room default (0, 0, 0)
+---
+# Result
+bool success
+string message
+---
+# Feedback
+string state
